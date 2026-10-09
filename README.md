@@ -1,13 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:0d2137,100:0d1117&height=220&section=header&text=Hasan%20Yi%C4%9Fit&fontSize=56&fontColor=58a6ff&animation=fadeIn&fontAlignY=38&desc=Researcher%20%C2%B7%20R%26D%20Engineer%20%C2%B7%20AI%20Specialist%20%C2%B7%20Academician&descAlignY=60&descColor=8b949e&descSize=16" width="100%"/>
+# 🧪 Hasan Yiğit
+### Researcher • R&D Engineer • AI Specialist • Academician
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=1200&color=58A6FF&center=true&vCenter=true&width=720&lines=Quantum+Computing+%26+Machine+Learning+Researcher;RF+%26+Electronics+%7C+Microstrip+Antenna+Design;Deep+Learning+%7C+Accelerated+%26+Parallel+Computing;Co-Founder+%40+QuevaTech;Ph.D.+Candidate+in+Science)](https://git.io/typing-svg)
+<br/>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=100&color=58A6FF&center=true&vCenter=true&width=900&lines=Quantum+Computing+%26+Machine+Learning+Researcher;RF+%26+Electronics+%7C+Microstrip+Antenna+Design;Deep+Learning+%7C+Accelerated+%26+Parallel+Computing;Co-Founder+at+QuevaTech;Ph.D.+Candidate+in+Science)](https://git.io/typing-svg)
 
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ygthasan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ygthasan/)
-[![Scholar](https://img.shields.io/badge/Google_Scholar-Publications-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=zU_84fUAAAAJ&hl=tr)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Publications-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=zU_84fUAAAAJ&hl=tr)
 [![Medium](https://img.shields.io/badge/Medium-Articles-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ygthasan)
 
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--3832--7055-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-3832-7055)
@@ -15,16 +18,22 @@
 [![Twitter](https://img.shields.io/badge/Twitter-@yigithasan__-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com/yigithasan_)
 [![Calendly](https://img.shields.io/badge/Calendly-Schedule_a_Meeting-006BFF?style=flat-square&logo=calendly&logoColor=white)](https://calendly.com/ygt22/30min)
 
+<br/>
+
+[![Animation](https://img.shields.io/badge/🎬-3D_Floating_Badges-58a6ff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ryo-ma/github-profile-trophy)
+
 </div>
 
 ---
 
-<img align="right" src="https://user-images.githubusercontent.com/74038190/212741999-016fddbd-617a-4448-8042-0ecf907aea25.gif" width="240"/>
-
-## About Me
+## 👨‍💼 About Me
 
 ```python
 class HasanYigit:
+    """
+    Research-focused engineer bridging quantum systems and AI 
+    for next-generation R&D initiatives.
+    """
     role        = [
         "Researcher", "R&D Engineer",
         "AI Specialist", "Academician"
@@ -33,7 +42,7 @@ class HasanYigit:
     status      = "Ph.D. Candidate in Science"
     location    = "Turkey"
 
-    interests   = [
+    research_interests   = [
         "Quantum Computing & QML",
         "Deep Learning & Neural Architectures",
         "RF & Electronics / Antenna Design",
@@ -49,25 +58,11 @@ class HasanYigit:
         )
 ```
 
-<br clear="right"/>
+<br/>
 
 ---
 
-## QuevaTech
-
-<img align="right" src="https://img.shields.io/badge/queva.tech-Independent_Research_Initiative-58a6ff?style=for-the-badge&logo=googlechrome&logoColor=white" />
-
-> *"Roots deep. Branches forward."*
-
-An independent academic research and innovation initiative focused on **deep tech**, **advanced engineering**, and **AI architectures** — operating as a non-profit, driven by scientific curiosity.
-
-**Research & Development Areas:**
-
-- True Random Number Generation (TRNG) & entropy analysis
-- Post-quantum cryptography & 6G physical layer security
-- Advanced RF / Microwave PCB architectures
-- Secure embedded systems & FPGA algorithms
-- AI-powered security infrastructure
+## 🏢 QuevaTech
 
 <div align="center">
 
@@ -79,9 +74,21 @@ An independent academic research and innovation initiative focused on **deep tec
 
 </div>
 
+> *"Roots deep. Branches forward."*
+
+An independent academic research and innovation initiative focused on **deep tech**, **advanced engineering**, and **AI architectures** — operating as a non-profit, driven by scientific curiosity.
+
+**Research & Development Areas:**
+
+- 🔐 True Random Number Generation (TRNG) & entropy analysis
+- 🔒 Post-quantum cryptography & 6G physical layer security
+- 📡 Advanced RF / Microwave PCB architectures
+- 🔧 Secure embedded systems & FPGA algorithms
+- 🤖 AI-powered security infrastructure
+
 ---
 
-## Research Areas
+## 🔬 Research Areas
 
 <div align="center">
 
@@ -99,7 +106,7 @@ An independent academic research and innovation initiative focused on **deep tec
 
 ---
 
-## Publications
+## 📚 Selected Publications
 
 <table>
 <tr>
@@ -128,17 +135,17 @@ Ed. Özen Z., Kartal E.
 
 <div align="center">
 
-[![View All](https://img.shields.io/badge/View_All_Publications_%E2%86%92-Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=zU_84fUAAAAJ&hl=tr)
+[![View All Publications →](https://img.shields.io/badge/View_All_Publications_%E2%86%92-Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=zU_84fUAAAAJ&hl=tr)
 
 </div>
 
 ---
 
-## Tech Stack
+## 💻 Tech Stack
 
 <div align="center">
 
-**Languages**
+### Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
@@ -146,7 +153,7 @@ Ed. Özen Z., Kartal E.
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-**AI / ML & Computer Vision**
+### AI / ML & Computer Vision
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
@@ -155,12 +162,12 @@ Ed. Özen Z., Kartal E.
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-**Quantum**
+### Quantum Computing
 
 ![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=qiskit&logoColor=white)
 ![PennyLane](https://img.shields.io/badge/PennyLane-00B272?style=for-the-badge&logoColor=white)
 
-**DevOps & Infrastructure**
+### DevOps & Infrastructure
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
@@ -174,14 +181,15 @@ Ed. Özen Z., Kartal E.
 
 ---
 
-## GitHub Stats
+## 🚀 3D Animated Elements
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ygt22&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e&rank_icon=github" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ygt22&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=8b949e&langs_count=6" height="170"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ygt22&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true" width="95%"/>
+![3D Animated Badge](https://img.shields.io/badge/🎯-Quantum_Computing-58a6ff?style=for-the-badge&logo=qiskit&logoColor=white&labelColor=0d1117)
+![3D Animated Badge](https://img.shields.io/badge/📡-RF_Electronics-FF6B6B?style=for-the-badge&logo=ieee&logoColor=white&labelColor=0d1117)
+![3D Animated Badge](https://img.shields.io/badge/🤖-Deep_Learning-4A90D9?style=for-the-badge&logo=pytorch&logoColor=white&labelColor=0d1117)
+![3D Animated Badge](https://img.shields.io/badge/🔐-Cryptography-00B272?style=for-the-badge&logo=cryptography&logoColor=white&labelColor=0d1117)
+![3D Animated Badge](https://img.shields.io/badge/🧮-Mathematics-FFA500?style=for-the-badge&logo=math&logoColor=white&labelColor=0d1117)
 
 </div>
 
