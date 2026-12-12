@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Deterministic generator for the profile banner.
 
 No randomness, no webfonts, no external services: the same inputs always
@@ -6,7 +5,7 @@ produce the same bytes, so `git diff` stays empty on a re-run.
 
     python3 tools/make_assets.py
 
-Output: assets/banner.svg (1200x360). The right panel is a normalised E-plane
+Output: assets/banner.svg (1200x300). The right panel is a normalised E-plane
 pattern sketch of a rectangular patch, computed here rather than drawn by hand;
 it is a sketch, not a simulated result, and is labelled as such.
 """
@@ -15,33 +14,13 @@ from __future__ import annotations
 import math
 import pathlib
 
-W, H = 1200, 360
-BG_TOP, BG_BOTTOM = "#0a0c10", "#141a22"
-INK, MUTED, FAINT = "#eef2f6", "#9fabb9", "#8b95a1"
-RULE, GRID, LABEL = "#22272e", "#202832", "#4a535f"
-DOT = "#6a7480"
-GOLD, GOLD_DARK = "#f0b45a", "#c98a2a"
-MONO = "SFMono-Regular, Menlo, Consolas, monospace"
-
-MONO_ADV = 0.6027  # advance width of the mono stack at 1px
-TAGLINE = "electromagnetics \u2192 medical imaging \u2192 AI that can be checked"
-TAGLINE_ADV = len(TAGLINE) * 15 * MONO_ADV + 6
-
-PLOT_CX, PLOT_CY, PLOT_R = 956.0, 182.0, 150.0
-
-
-def meta_row(x: float, y: float, size: float, items: list[str]) -> str:
-    """One <text> with tspans: the renderer handles spacing, not us."""
-    parts = []
-    for i, item in enumerate(items):
-        parts.append(f'<tspan fill="{FAINT}">{item.replace("&", "&amp;")}</tspan>')
-        if i != len(items) - 1:
-            parts.append(f'<tspan fill="{DOT}"> \u00b7 </tspan>')
-    return (
-        f'<text x="{x}" y="{y}" font-size="{size}" letter-spacing="0.4">'
-        + "".join(parts)
-        + "</text>"
-    )
+W, H = 1200, 300
+GRAPHITE, PANEL = "#101415", "#192122"
+INK, MUTED = "#f4f2ea", "#c0c9c5"
+RULE, GRID = "#394647", "#354342"
+COPPER = "#f5ba87"
+SANS = "system-ui, sans-serif"
+PLOT_CX, PLOT_CY, PLOT_R = 936.0, 148.0, 104.0
 
 
 def pattern_path(cx: float, cy: float, r_max: float, steps: int = 361) -> str:
@@ -78,43 +57,18 @@ def polar_grid(cx: float, cy: float, r_max: float) -> str:
 
 
 def banner() -> str:
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Hasan Yiğit — research assistant in software engineering, Muğla University; co-founder of QuevaTech">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="{BG_TOP}"/>
-      <stop offset="1" stop-color="{BG_BOTTOM}"/>
-    </linearGradient>
-    <linearGradient id="lobe" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="{GOLD}" stop-opacity="0.30"/>
-      <stop offset="1" stop-color="{GOLD_DARK}" stop-opacity="0.05"/>
-    </linearGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="{GOLD}" stop-opacity="0.95"/>
-      <stop offset="1" stop-color="{GOLD_DARK}" stop-opacity="0.50"/>
-    </linearGradient>
-  </defs>
-
-  <rect width="{W}" height="{H}" fill="url(#bg)"/>
-  <rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" fill="none" stroke="#1a1f26" stroke-width="1"/>
-
-  <!-- right panel: normalised E-plane sketch -->
-  <g>
+    pattern = pattern_path(PLOT_CX, PLOT_CY, PLOT_R)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
+  <rect x="1" y="1" width="1198" height="298" rx="18" fill="{GRAPHITE}" stroke="{RULE}" stroke-width="2"/>
+  <rect x="718" y="19" width="446" height="262" rx="10" fill="{PANEL}"/>
   {polar_grid(PLOT_CX, PLOT_CY, PLOT_R)}
-  <path d="{pattern_path(PLOT_CX, PLOT_CY, PLOT_R)}" fill="url(#lobe)" stroke="url(#edge)" stroke-width="1.6"/>
-  <line x1="{PLOT_CX}" y1="{PLOT_CY}" x2="{PLOT_CX}" y2="{PLOT_CY - PLOT_R - 10:.1f}" stroke="{GOLD}" stroke-width="1" stroke-dasharray="3 4" stroke-opacity="0.5"/>
-  <circle cx="{PLOT_CX}" cy="{PLOT_CY}" r="2.6" fill="{GOLD}"/>
-  <text x="{PLOT_CX + PLOT_R:.1f}" y="345" text-anchor="end" font-family="{MONO}" font-size="10" fill="#6c7784" letter-spacing="1.4">E-PLANE \u00b7 SKETCH, NOT A SIMULATION</text>
-  </g>
-
-  <!-- left: identity -->
-  <g font-family="{MONO}">
-    <text x="72" y="90" font-size="11" fill="{MUTED}" letter-spacing="3.1">RESEARCH ASSISTANT \u00b7 SOFTWARE ENGINEERING</text>
-    <text x="70" y="157" font-family="Georgia, 'Times New Roman', serif" font-size="58" fill="{INK}" letter-spacing="-0.4">Hasan Yiğit</text>
-    <text x="72" y="196" font-size="15" fill="{MUTED}">electromagnetics <tspan fill="{GOLD}">\u2192</tspan> medical imaging <tspan fill="{GOLD}">\u2192</tspan> AI that can be checked</text>
-    <line x1="72" y1="225" x2="{72 + TAGLINE_ADV:.1f}" y2="225" stroke="{RULE}" stroke-width="1"/>
-    {meta_row(72, 255, 12, ["Muğla Sıtkı Koçman University", "QuevaTech co-founder", "TA4FRM"])}
-    {meta_row(72, 283, 12, ["PhD candidate", "37.2153° N, 28.3636° E"])}
-  </g>
+  <path d="{pattern}" fill="{COPPER}" fill-opacity=".20" stroke="{COPPER}" stroke-width="3"/>
+  <circle cx="{PLOT_CX}" cy="{PLOT_CY}" r="4" fill="{COPPER}"/>
+  <text x="936" y="269" text-anchor="middle" font-family="{SANS}" font-size="19" fill="{MUTED}">E-plane sketch</text>
+  <path d="M56 57h72" stroke="{COPPER}" stroke-width="4"/>
+  <text x="55" y="135" font-family="Georgia, serif" font-size="78" fill="{INK}">Hasan Yiğit</text>
+  <text x="59" y="197" font-family="{SANS}" font-size="34" fill="{MUTED}">Software engineering</text>
+  <text x="59" y="243" font-family="{SANS}" font-size="34" fill="{MUTED}">Research &amp; open source</text>
 </svg>
 """
 
