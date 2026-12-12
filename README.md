@@ -1,70 +1,30 @@
-<div align="center">
-  <img src="assets/banner.svg" width="100%" alt="Hasan Yiğit — research assistant in software engineering at Muğla Sıtkı Koçman University; co-founder of QuevaTech">
-</div>
+<img src="assets/banner.svg" width="100%" alt="" />
 
-<p align="center">
-  <a href="https://yigithasan.com/">yigithasan.com</a> &nbsp;·&nbsp;
-  <a href="https://scholar.google.com/citations?user=zU_84fUAAAAJ">scholar</a> &nbsp;·&nbsp;
-  <a href="https://orcid.org/0000-0002-3832-7055">orcid</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/ygthasan/">linkedin</a> &nbsp;·&nbsp;
-  <a href="mailto:yigithasan22@gmail.com">mail</a>
-</p>
+# Hasan Yiğit
 
-## Where the work sits
+Research assistant in Software Engineering at Muğla Sıtkı Koçman University and co-founder of [QuevaTech](https://queva.tech/). My work spans software for antenna design, machine learning for dental radiography, and formal verification in Lean 4.
 
-Three threads, one habit — nothing counts until it is measured.
+**[yigithasan.com](https://yigithasan.com/)** · [Google Scholar](https://scholar.google.com/citations?user=zU_84fUAAAAJ) · [ORCID](https://orcid.org/0000-0002-3832-7055) · [LinkedIn](https://www.linkedin.com/in/ygthasan/)
 
-- **Electromagnetic design.** Antennas and microstrip structures, and the tooling that makes their design repeatable instead of artisanal.
-- **Medical imaging.** Deep-learning pipelines for dental radiography; the 2025 *Oral Radiology* paper is the current published result.
-- **Machines that can be checked.** Proof search, kernels, benchmarks — systems whose claims are settled by a checker rather than by a confident paragraph.
+## Selected projects
 
-Research assistant in the Software Engineering department at Muğla Sıtkı Koçman University and a PhD candidate. At [QuevaTech](https://queva.tech) we build hardware-anchored randomness with a zero-trust threat model.
-
-## Right now
-
-| Thread | Where it stands |
-|:--|:--|
-| **Entropy** | TRNG and entropy analysis at QuevaTech — physical randomness, zero-trust delivery. Co-founder. |
-| **Verification** | Lean 4 proof harness: frozen challenge, lemma DAG, `#print axioms` audit, sandboxed final comparator. My fork of [NousResearch/proof-finder](https://github.com/NousResearch/proof-finder) is where the experiments live. |
-| **Imaging** | Deep-learning pipelines for panoramic radiographs, from preprocessing to a validated detector. |
-
-## Selected work
-
-| Repository | What it is | Stack |
-|:--|:--|:--|
-| **[proof-finder](https://github.com/ygt22/proof-finder)** | Lean 4 theorem proving and counterexample disproof: compile, `#print axioms` audit, sandboxed comparator. | <code>Lean 4</code>&nbsp;·&nbsp;<code>Python</code> |
-| **[Microstrip-Antenna-Calculator](https://github.com/ygt22/Microstrip-Antenna-Calculator)** | Rectangular patch dimensions in mm from substrate εr, thickness and target frequency; Windows build. | <code>Python</code>&nbsp;·&nbsp;<code>PyQt5</code> |
-| **[Getting-Started-Derivative-Test](https://github.com/ygt22/Getting-Started-Derivative-Test)** | Teaching notebook: first-derivative test, worked example, SymPy plots. | <code>Jupyter</code>&nbsp;·&nbsp;<code>SymPy</code> |
-| **[file_sorter](https://github.com/ygt22/file_sorter)** | CLI that renames and copies files into a date-stamped output tree. | <code>Python</code> |
-| **[tree-database](https://github.com/ygt22/tree-database)** | MySQL model and queries over the NYC 2015 street-tree census. | <code>MySQL</code> |
-
-<sub>Also on this account, less polished: `Introduction-to-Linux` (lecture slides), `c_num_diff` (numerical differentiation), `derinogrenme` (fork).</sub>
+- **[Microstrip Antenna Calculator](https://github.com/ygt22/Microstrip-Antenna-Calculator)** — Python/PyQt5 desktop tool that estimates rectangular patch dimensions from substrate properties and target frequency.
+- **[Proof Finder](https://github.com/ygt22/proof-finder)** — My fork of [NousResearch/proof-finder](https://github.com/NousResearch/proof-finder) for exploring machine-checked proofs and counterexamples in Lean 4.
+- **[First-Derivative Test](https://github.com/ygt22/Getting-Started-Derivative-Test)** — A teaching notebook with a worked calculus example and SymPy plots.
+- **[File Sorter](https://github.com/ygt22/file_sorter)** — Python CLI that renames and copies files into a date-stamped directory tree.
+- **[NYC Street Tree Database](https://github.com/ygt22/tree-database)** — MySQL schema and queries for the 2015 NYC street tree census.
 
 ## Publications
 
-| Year | Venue | Work |
-|:--|:--|:--|
-| 2025 | *Oral Radiology* | [A novel deep-learning-based pipeline architecture for pulp stone detection on panoramic radiographs](https://doi.org/10.1007/s11282-025-00804-7) — Yiğit H. et al. |
-| 2023 | *AEÜ — Int. J. Electronics and Communications* | [A novel model-based technique to improve design processes for microstrip antennas](https://doi.org/10.1016/j.aeue.2023.154570) — Yiğit H., Karayahşi K. |
-| 2023 | Nobel Akademik Yayıncılık | Denetimsiz Makine Öğrenmesi Algoritmaları — Bulanık C-Ortalamalar Algoritması — Koçoğlu F. Ö., Yiğit H. (book chapter) |
-| 2021 | *IEEE PIERS* | [Model-based Microstrip Antenna Design](https://doi.org/10.1109/piers53385.2021.9694697) — Yiğit H., Karayahşi K. |
+- **2025 · Oral Radiology** — [A novel deep-learning-based pipeline architecture for pulp stone detection on panoramic radiographs](https://doi.org/10.1007/s11282-025-00804-7)
+- **2023 · AEU – International Journal of Electronics and Communications** — [A novel model-based technique to improve design processes for microstrip antennas](https://doi.org/10.1016/j.aeue.2023.154570)
+- **2023 · Nobel Akademik Yayıncılık** — “Bulanık C-Ortalamalar Algoritması,” a chapter in *Denetimsiz Makine Öğrenmesi Algoritmaları*.
+- **2021 · IEEE PIERS** — [Model-based Microstrip Antenna Design](https://doi.org/10.1109/piers53385.2021.9694697)
 
-## Toolbox
+## Tools & interests
 
-- **Languages** — `Python` `C` `CUDA` `SQL` `R` `JavaScript` `LaTeX`
-- **Learning / vision** — `PyTorch` `TensorFlow` `scikit-learn` `OpenCV` `NumPy` `pandas` `Jupyter`
-- **Electromagnetics** — `ANSYS HFSS`, patch and microstrip synthesis, model-based design
-- **Systems** — `Linux` `Docker` `Git` `FastAPI` `MySQL` `PostgreSQL`
-- **Verification** — `Lean 4` `Mathlib` `SymPy`
+- **Software:** Python, C, SQL, Linux, Docker
+- **Research:** PyTorch, OpenCV, Jupyter, Lean 4, Mathlib, ANSYS HFSS
+- **Amateur radio:** A-class licence, callsign **TA4FRM** (KM47, Muğla)
 
-<sub>Working knowledge, not daily: Qiskit, PennyLane, Kubernetes.</sub>
-
-## Elsewhere
-
-<a href="https://x.com/yigithasan_">X</a> · <a href="https://medium.com/@ygthasan">medium</a> · <a href="https://www.researchgate.net/profile/Hasan-Yigit-7">researchgate</a> · <a href="https://queva.tech">queva.tech</a>
-
-Amateur radio keeps the RF side honest — A-class licence, callsign **TA4FRM** (Muğla, KM47).
-
----
-
-<sub>Every asset here is generated by <a href="tools/make_assets.py"><code>tools/make_assets.py</code></a>: no badge services, nothing that goes stale.</sub>
+[Email](mailto:yigithasan22@gmail.com) · [ResearchGate](https://www.researchgate.net/profile/Hasan-Yigit-7) · [Medium](https://medium.com/@ygthasan) · [X](https://x.com/yigithasan_)
