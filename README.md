@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <a href="https://hasan2ygt.web.app">website</a> &nbsp;·&nbsp;
+  <a href="https://yigithasan.com/">yigithasan.com</a> &nbsp;·&nbsp;
   <a href="https://scholar.google.com/citations?user=zU_84fUAAAAJ">scholar</a> &nbsp;·&nbsp;
   <a href="https://orcid.org/0000-0002-3832-7055">orcid</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/ygthasan/">linkedin</a> &nbsp;·&nbsp;
